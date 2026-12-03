@@ -1,9 +1,9 @@
 // --> DECLARAÇÃO DE VARIÁVEIS
 // Preço da gasolina
-const gasolinePrice = Number(prompt("Digite o preço da gasolina (R$):"))
+const gasolinePrice = Number(prompt("Digite o preco da gasolina (R$):"))
 
 // Distância total
-const distance = Number(prompt("Digite a distância até o destino (km):"))
+const distance = Number(prompt("Digite a distancia ate o destino (km):"))
 // Consumo do carro
 const consumption = Number(prompt("Digite o consumo do carro (km/L):"))
 // Consumo total da viagem
@@ -15,11 +15,11 @@ const costPerKm = gasolinePrice / consumption
 const costTotal = costPerKm * distance
 
 console.log("---------------------STATUS---------------------")
-console.log(`Distância total: ${distance} km.`)
+console.log(`Distancia total: ${distance} km.`)
 console.log(`Consumo do carro: ${consumption} km/L.`)
 console.log(`Consumo total: ${consumptionTotal.toFixed(2)} L.`)
 console.log("")
-console.log(`Preço da gasolina: R$ ${gasolinePrice.toFixed(2)}.`)
+console.log(`Preco da gasolina: R$ ${gasolinePrice.toFixed(2)}.`)
 console.log(`Custo por km: R$ ${costPerKm.toFixed(2)}.`)
 console.log(`Custo total: R$ ${costTotal.toFixed(2)}.`)
 console.log("------------------------------------------------")

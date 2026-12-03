@@ -1,6 +1,6 @@
 // --> DECLARAÇÃO DE VARIÁVEIS
 // Saldo atual do cartão
-let val_card = Number(prompt("Digite o saldo do cartão:"))
+let val_card = Number(prompt("Digite o saldo do cartao:"))
 // Saldo restante do cartão
 let val_remaining = 0
 // Quantidade de viagens possíveis
@@ -9,7 +9,7 @@ let quant_trip = 0
 // Começo da saída final
 console.log("---------------STATUS---------------")
 console.log(`Saldo atual: R$ ${val_card.toFixed(2)}.`)
-console.log("Tarifa: R$ 5.00.")
+console.log("Tarifa: R$ 5,00.")
 // Se o saldo do cartão for menor que R$ 5.00, então não é possível viajar
 if (val_card < 5){
     console.log("Quantidade de viagens: 0.")

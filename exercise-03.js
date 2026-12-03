@@ -13,8 +13,8 @@ let transfer_time_minutes = transfer_time_seconds / 60
 // Saída final
 console.log("---------------------STATUS---------------------")
 console.log(`Tamanho do arquivo: ${file_size} GB.`)
-console.log(`Velocidade da rede: ${net_speed} Mbps`)
-console.log(`Tempo estimado de transferência:`)
+console.log(`Velocidade da rede: ${net_speed} Mbps.`)
+console.log(`Tempo estimado de transferencia:`)
 console.log(` - ${transfer_time_seconds.toFixed(2)} segundos.`)
 console.log(` - ${transfer_time_minutes.toFixed(2)} minutos.`)
 console.log("------------------------------------------------")
