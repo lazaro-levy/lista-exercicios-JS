@@ -1,4 +1,5 @@
 // --> DECLARAÇÃO DE VARIÁVEIS
+
 // Preço da gasolina
 const gasolinePrice = Number(prompt("Digite o preco da gasolina (R$):"))
 

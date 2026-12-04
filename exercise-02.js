@@ -1,4 +1,5 @@
 // --> DECLARAÇÃO DE VARIÁVEIS
+
 // Saldo atual do cartão
 let val_card = Number(prompt("Digite o saldo do cartao:"))
 // Saldo restante do cartão

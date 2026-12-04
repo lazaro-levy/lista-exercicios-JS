@@ -1,4 +1,5 @@
 // --> DECLARAÇÃO DE VARIÁVEIS
+
 // Megabits por GigaByte
 const MBIT_PER_GB = 8192
 // Tamanho do arquivo

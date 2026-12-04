@@ -1,4 +1,5 @@
 // --> DECLARAÇÃO DE VARIÁVEIS
+
 // Valor do troco
 let change_val = parseInt(prompt("Digite o valor do troco (R$):"))
 

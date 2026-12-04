@@ -1,44 +1,74 @@
 // --> DECLARAÇÃO DE VARIÁVEIS
-// Hora atual
-const hour = parseInt(prompt("Digite a hora atual (sem minutos e segundos):"))
-// Minuto atual
-const minute = parseInt(prompt("Digite o minuto atual (sem segundos):"))
-// Hora formatada
-let formattedHour = 0
-// Minuto formatado
-let formattedMinute = 0
+
+// Dia da semana
+const weekDay = Number(prompt("Digite o dia da semana (0-6):"))
+// Idade
+const age = Number(prompt("Digite a idade:"))
+// Verificação para condição de estudante
+const student = confirm("Escolha OK se é estudante:")
+
+// Todos os dias da semana
+const week = [
+    "Domingo",
+    "Segunda-feira",
+    "Terça-feira",
+    "Quarta-feira",
+    "Quinta-feira",
+    "Sexta-feira",
+    "Sábado"
+]
+// Valor do ingresso
+let ticket = 40
+
 
 // Começo da saída final
 console.log("---------------------STATUS---------------------")
 
-// Se a hora estiver fora do intervalo de 0 a 23 ou o minuto estiver fora do intervalo de 0 a 59
-if (isNaN(hour) || isNaN(minute) || hour > 23 || hour < 0 || minute > 59 || minute < 0) {
-    console.log("Horario: inválido.")
+// Se não for um dia da semana ou idade válida
+if (weekDay < 0 || weekDay > 6 || age < 0 || !Number.isInteger(age) || !Number.isInteger(weekDay)) {
+
+    console.log(`Entrada(s) inválida(s)! Tente novamente.`)
 }
-// Se a hora for válida
-else{
-    // Formatação da hora em dois dígitos, se não houver dois acrescenta-se um 0 à esquerda
-    formattedHour = String(hour).padStart(2, "0")
-    // Formatação do minuto em dois dígitos, se não houver dois acrescenta-se um 0 à esquerda
-    formattedMinute = String(minute).padStart(2, "0")
+// Se for um dia da semana e idade válida
+else {
 
-    console.log(`Horario: ${formattedHour}:${formattedMinute}.`)
+    console.log(`Subtotal: ${ticket.toFixed(2)}.`)
+    console.log(`Dia da semana: ${week[weekDay]}.`)
+    console.log(`Idade: ${age}.`)
 
-    // Se a hora estiver entre 0h até 5h, indepedente dos minutos
-    if (hour < 6 ) {
-        console.log("Boa madrugada!")
+    // Se o dia da semana for terça
+    if (weekDay === 2) {
+
+        ticket = ticket / 2
+        console.log(`Condição: Promoção de Terça-feira.`)
+        console.log(`Desconto: 50%.`)
     }
-    // Se a hora estiver entre 6h até 11h, indepedente dos minutos
-    else if (hour < 12){
-        console.log("Bom dia!")
-    }
-    // Se a hora estiver entre 12h até 17h, indepedente dos minutos
-    else if (hour < 18){
-        console.log("Boa tarde!")
-    }
-    // Se a hora estiver entre 18h até 23h, indepedente dos minutos
+    // Se o dia da semana não for terça
     else {
-        console.log("Boa noite!")
+
+        // Se a pessoa tiver menos de 12 anos ou 60 anos ou mais
+        if (age < 12 || age >= 60) {
+
+            ticket = ticket / 2
+            console.log(`Condição: Promoção por idade.`)
+            console.log(`Desconto: 50%.`)
+        }
+        // Se a pessoa for estudante
+        else if (student === true) {
+
+            ticket = ticket / 2
+            console.log(`Condição: Promoção para estudantes.`)
+            console.log(`Desconto: 50%.`)
+        }
+        // Se a pessoa não tiver alguma condição específica
+        else {
+
+            console.log(`Condição: Sem promoção.`)
+            console.log(`Desconto: 0%.`)
+        }
     }
+
+    console.log(`Total: ${ticket.toFixed(2)}.`)
 }
+
 console.log("------------------------------------------------")

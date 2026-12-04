@@ -1,4 +1,5 @@
 // --> DECLARAÇÃO DE VARIÁVEIS
+
 // Valor da compra
 const purchaseVal = Number(prompt("Digite o valor da compra (R$):"))
 // Peso da compra

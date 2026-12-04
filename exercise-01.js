@@ -1,4 +1,5 @@
 // --> DECLARAÇÃO DE VARIÁVEIS
+
 // Valor da conta
 let val_account = Number(prompt("Digite o valor da conta (R$):"))
 // Confirmação da taxa de serviço
