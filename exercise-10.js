@@ -10,10 +10,10 @@ let loanInstallmentMax = 0
 // Começo da saída final
 console.log("---------------------STATUS---------------------")
 
-// Se qualquer valor não for um número ou não for igual ou menor a zero
+// Se qualquer valor não for um número ou for igual ou menor a zero
 if (isNaN(salary) || isNaN(loanInstallment) || salary <= 0 || loanInstallment <= 0) {
 
-    console.log(`Entrada(s) inválida(s)! Tente novamente.`)
+    console.log("Entrada(s) inválida(s)! Tente novamente.")
 }
 else {
 
